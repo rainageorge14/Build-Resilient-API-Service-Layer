@@ -42,4 +42,6 @@ Every component directly talks to the server, making the app difficult to mainta
 
 # Deployment URL
 
-Add deployed URL here later.
+https://build-resilient-api-service-layer-phi.vercel.app/
+Submission branch update
+
